@@ -50,7 +50,11 @@
 | gt150f | e150b      | ? | die also known as d6_gt150f |
 | gt150f | e150f      | ? | die also known as d6_gt150f |
 | gt150f | e150f_sc   | ? | die also known as d6_gt150f |
-| gt300f | | | |
+| gt300f | gt300f     | ? | |
+| gt300f | gt300f_sc  | ? | |
+| gt300f | gx300b     | ? | |
+| gt300f | gx300f     | ? | |
+| gt300f | gx300fsc   | ? | |
 
 ## Arria V
 
