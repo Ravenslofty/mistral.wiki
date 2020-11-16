@@ -1,28 +1,46 @@
 ## Cyclone V
 
-|  die   |   model   | SKU (part number) | notes |
-|--------|-----------|-------------------|-------|
-| gx25f  | gx25b     | ? | |
-| gx25f  | gx25f     | ? | |
-| gx25f  | gx25b_sc  | ? | |
-| e50f   | e25b      | ? | |
-| e50f   | e25f      | ? | |
-| e50f   | e50b      | ? | |
-| sx50f  | se30b     | ? | |
-| sx50f  | se30b_sc  | ? | |
-| sx50f  | se30bs    | ? | |
-| sx50f  | se30bs_sc | ? | |
-| sx50f  | se50b     | ? | |
-| sx50f  | se50b_sc  | ? | |
-| sx50f  | se50bs    | ? | |
-| sx50f  | se50bs_sc | ? | |
-| sx50f  | se50m     | ? | |
-| sx50f  | sx30f     | ? | |
-| sx50f  | sx30f_sc  | ? | |
-| sx50f  | sx50f     | ? | |
-| sx50f  | sx50f_sc  | ? | |
+|  die   |    model   | SKU (part number) | notes |
+|--------|------------|-------------------|-------|
+| gx25f  | gx25b      | ? | |
+| gx25f  | gx25f      | ? | |
+| gx25f  | gx25b_sc   | ? | |
+| e50f   | e25b       | ? | |
+| e50f   | e25f       | ? | |
+| e50f   | e50b       | ? | |
+| sx50f  | se30b      | ? | |
+| sx50f  | se30b_sc   | ? | |
+| sx50f  | se30bs     | ? | |
+| sx50f  | se30bs_sc  | ? | |
+| sx50f  | se50b      | ? | |
+| sx50f  | se50b_sc   | ? | |
+| sx50f  | se50bs     | ? | |
+| sx50f  | se50bs_sc  | ? | |
+| sx50f  | se50m      | ? | |
+| sx50f  | sx30f      | ? | |
+| sx50f  | sx30f_sc   | ? | |
+| sx50f  | sx50f      | ? | |
+| sx50f  | sx50f_sc   | ? | |
 | gt75f  | | | |
-| sx120f | | | |
+| sx120f | se120b     | 5CSEBA6 | |
+| sx120f | se120bs    | ? | |
+| sx120f | se120bm    | ? | |
+| sx120f | se120b_sc  | ? | |
+| sx120f | se120bs_sc | ? | |
+| sx120f | se120bm_sc | ? | |
+| sx120f | se90b      | ? | |
+| sx120f | se90bs     | ? | |
+| sx120f | se90m      | ? | |
+| sx120f | se90b_sc   | ? | |
+| sx120f | se90bs_sc  | ? | |
+| sx120f | se90m_sc   | ? | |
+| sx120f | st120f     | ? | |
+| sx120f | st120f_sc  | ? | |
+| sx120f | st90f      | ? | |
+| sx120f | st90f_sc   | ? | |
+| sx120f | sx120f_sc  | ? | |
+| sx120f | sc90f      | ? | |
+| sx120f | sx90f_sc   | ? | |
 | gt150f | | | AKA d6_gt150f |
 | gt300f | | | |
 
