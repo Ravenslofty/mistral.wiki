@@ -21,7 +21,12 @@
 | sx50f  | sx30f_sc   | ? | |
 | sx50f  | sx50f      | ? | |
 | sx50f  | sx50f_sc   | ? | |
-| gt75f  | | | |
+| gt75f  | gx75b      | ? | |
+| gt75f  | gt75f      | ? | |
+| gt75f  | gt75f_sc   | ? | |
+| gt75f  | gx50b      | ? | |
+| gt75f  | gx50f      | ? | |
+| gt75f  | gx50fsc    | ? | |
 | sx120f | se120b     | 5CSEBA6 | |
 | sx120f | se120bs    | ? | |
 | sx120f | se120bm    | ? | |
