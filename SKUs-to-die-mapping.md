@@ -79,7 +79,9 @@ Notes:
 - sx-prefixed dies have hard ARM cores on them
   - bs-suffixed models have one ARM core
   - bm-suffixed models have a hard memory controller
-- _sc suffixed models can [correct](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/an/an539.pdf) single-bit Config RAM CRC32 errors
+- b suffixed models belong to a "base" family
+- f suffixed models belong to a "transciever extended features" family
+- sc suffixed models can [correct](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/an/an539.pdf) single-bit Config RAM CRC32 errors
 
 ## Arria V
 
