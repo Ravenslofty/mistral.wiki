@@ -47,9 +47,9 @@
 | sx120f | sc90f      | ? | |
 | sx120f | sx90f_sc   | ? | |
 | gt150f | gt150f     | ? | die also known as d6_gt150f |
-| gt150f | e150b      | ? | die also known as d6_gt150f |
-| gt150f | e150f      | ? | die also known as d6_gt150f |
-| gt150f | e150f_sc   | ? | die also known as d6_gt150f |
+| gt150f | e150b      | 5CEBA9? | die also known as d6_gt150f |
+| gt150f | e150f      | 5CEBA9? | die also known as d6_gt150f |
+| gt150f | e150f_sc   | 5CEBA9? | die also known as d6_gt150f |
 | gt300f | gt300f     | ? | |
 | gt300f | gt300f_sc  | ? | |
 | gt300f | gx300b     | ? | |
