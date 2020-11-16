@@ -6,8 +6,8 @@
 | gx25f  | gx25f      | ? | |
 | gx25f  | gx25b_sc   | ? | |
 | e50f   | e25b       | 5CEBA2?           | 9430   | |
-| e50f   | e25f       | 5CEFA2?           | 9430   | |
 | e50f   | e50b       | 5CEBA4?           | 18480  | |
+| e50f   | e25f       | 5CEFA2?           | 9430   | |
 | e50f   | e50f?      | 5CEFA4?           | 18480  | |
 | sx50f  | se30b      | ? | |
 | sx50f  | se30b_sc   | ? | |
