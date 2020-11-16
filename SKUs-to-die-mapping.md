@@ -7,7 +7,7 @@
 | gx25f  | gx25b_sc   | ? | |
 | e50f   | e25b       | 5CEBA2? | |
 | e50f   | e25f       | 5CEBA2? | |
-| e50f   | e50b       | ? | |
+| e50f   | e50b       | 5CEBA4? | |
 | sx50f  | se30b      | ? | |
 | sx50f  | se30b_sc   | ? | |
 | sx50f  | se30bs     | ? | |
