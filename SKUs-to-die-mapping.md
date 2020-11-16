@@ -1,7 +1,7 @@
 ## Cyclone V
 
-|  die   |    model   | SKU (part number) | notes |
-|--------|------------|-------------------|-------|
+|  die   |    model   | SKU (part number) | ALMs | notes |
+|--------|------------|-------------------|------|------|
 | gx25f  | gx25b      | ? | |
 | gx25f  | gx25f      | ? | |
 | gx25f  | gx25b_sc   | ? | |
@@ -27,7 +27,7 @@
 | gt75f  | gx50b      | ? | |
 | gt75f  | gx50f      | ? | |
 | gt75f  | gx50fsc    | ? | |
-| sx120f | se120b     | 5CSEBA6 | |
+| sx120f | se120b     | 5CSEBA6 | 41910 | |
 | sx120f | se120bs    | ? | |
 | sx120f | se120bm    | ? | |
 | sx120f | se120b_sc  | ? | |
@@ -46,10 +46,10 @@
 | sx120f | sx120f_sc  | ? | |
 | sx120f | sc90f      | ? | |
 | sx120f | sx90f_sc   | ? | |
-| gt150f | gt150f     | 5CGTFD7? | die also known as d6_gt150f |
-| gt150f | e150b      | 5CEBA7/5CEBA9? | die also known as d6_gt150f |
-| gt150f | e150f      | 5CEFA7/5CEFA9? | die also known as d6_gt150f |
-| gt150f | e150f_sc   | 5CEFA7/5CEFA9? | die also known as d6_gt150f |
+| gt150f | gt150f     | 5CGTFD7? | | die also known as d6_gt150f |
+| gt150f | e150b      | 5CEBA7/5CEBA9? | | die also known as d6_gt150f |
+| gt150f | e150f      | 5CEFA7/5CEFA9? | | die also known as d6_gt150f |
+| gt150f | e150f_sc   | 5CEFA7/5CEFA9? | | die also known as d6_gt150f |
 | gt300f | gt300f     | 5CGTFD9? | |
 | gt300f | gt300f_sc  | 5CGTFD9? | |
 | gt300f | gx300b     | ? | |
@@ -58,17 +58,17 @@
 
 ## Arria V
 
-|   die    | model | SKU (part number) | notes |
-|----------|-------|-------------------|-------|
+|   die    | model | SKU (part number) | ALMs | notes |
+|----------|-------|-------------------|------|-------|
 | arriava3 | ? | 5AGXBA3 | |
 | arriava7 | | | |
 | arriavb3 | | | |
-| arriavb5 | | | AKA arriav_soc_b5 |
+| arriavb5 | | | | AKA arriav_soc_b5 |
 | arriavb7 | | | |
 | arriavd3 | | | |
 
 ## Cyclone 10 GX
 
-| die | model | SKU (part number) | notes |
-|-----|-------|-------------------|-------|
+| die | model | SKU (part number) | ALMs | notes |
+|-----|-------|-------------------|------|-------|
 | nightfury1 | | | Possibly for all C10GX chips? |
