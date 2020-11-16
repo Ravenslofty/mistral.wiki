@@ -59,6 +59,11 @@
 | gt300f | gx300f     | ?                 | 113560 | |
 | gt300f | gx300fsc   | ?                 | 113560 | |
 
+Notes:
+- sx-prefixed dies have hard ARM cores on them
+  - bs-suffixed models have one ARM core
+  - bm-suffixed models have a hard memory controller
+
 ## Arria V
 
 |   die    | model | SKU (part number) | ALMs | notes |
