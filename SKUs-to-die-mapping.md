@@ -14,15 +14,15 @@
 
 |   die    | model | SKU (part number) | notes |
 |----------|-------|-------------------|-------|
-| arriava3 | | |
-| arriava7 | | |
-| arriavb3 | | |
-| arriavb5 | | AKA arriav_soc_b5 |
-| arriavb7 | | |
-| arriavd3 | | |
+| arriava3 | | | |
+| arriava7 | | | |
+| arriavb3 | | | |
+| arriavb5 | | | AKA arriav_soc_b5 |
+| arriavb7 | | | |
+| arriavd3 | | | |
 
 ## Cyclone 10 GX
 
 | die | model | SKU (part number) | notes |
 |-----|-------|-------------------|-------|
-| nightfury1 | | Possibly for all C10GX chips? |
+| nightfury1 | | | Possibly for all C10GX chips? |
