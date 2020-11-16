@@ -6,7 +6,7 @@
 | gx25f  | gx25f      | ? | |
 | gx25f  | gx25b_sc   | ? | |
 | e50f   | e25b       | 5CEBA2? | |
-| e50f   | e25f       | 5CEBA2? | |
+| e50f   | e25f       | 5CEFA2? | |
 | e50f   | e50b       | 5CEBA4? | |
 | sx50f  | se30b      | ? | |
 | sx50f  | se30b_sc   | ? | |
@@ -48,8 +48,8 @@
 | sx120f | sx90f_sc   | ? | |
 | gt150f | gt150f     | ? | die also known as d6_gt150f |
 | gt150f | e150b      | 5CEBA7/5CEBA9? | die also known as d6_gt150f |
-| gt150f | e150f      | 5CEBA7/5CEBA9? | die also known as d6_gt150f |
-| gt150f | e150f_sc   | 5CEBA7/5CEBA9? | die also known as d6_gt150f |
+| gt150f | e150f      | 5CEFA7/5CEFA9? | die also known as d6_gt150f |
+| gt150f | e150f_sc   | 5CEFA7/5CEFA9? | die also known as d6_gt150f |
 | gt300f | gt300f     | ? | |
 | gt300f | gt300f_sc  | ? | |
 | gt300f | gx300b     | ? | |
