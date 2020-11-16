@@ -1,11 +1,13 @@
 ## Cyclone V
 
-|  die   | model | SKU (part number) | notes |
-|--------|-------|-------------------|-------|
-| gx25f  | | | |
-| e50f   | e25b | ? | |
-| e50f   | e25f | ? | |
-| e50f   | e50b | ? | |
+|  die   |  model   | SKU (part number) | notes |
+|--------|----------|-------------------|-------|
+| gx25f  | gx25b    | ? | |
+| gx25f  | gx25f    | ? | |
+| gx25f  | gx25b_sc | ? | |
+| e50f   | e25b     | ? | |
+| e50f   | e25f     | ? | |
+| e50f   | e50b     | ? | |
 | sx50f  | | | |
 | gt75f  | | | |
 | sx120f | | | |
