@@ -14,7 +14,7 @@
 
 |   die    | model | SKU (part number) | notes |
 |----------|-------|-------------------|-------|
-| arriava3 | | | |
+| arriava3 | ? | 5AGXBA3D4F27C4 | |
 | arriava7 | | | |
 | arriavb3 | | | |
 | arriavb5 | | | AKA arriav_soc_b5 |
