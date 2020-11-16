@@ -5,10 +5,12 @@
 | gx25f  | gx25b      | ? | |
 | gx25f  | gx25f      | ? | |
 | gx25f  | gx25b_sc   | ? | |
-| e50f   | e25b       | 5CEBA2?           | 9430   | |
-| e50f   | e50b       | 5CEBA4?           | 18480  | |
-| e50f   | e25f       | 5CEFA2?           | 9430   | |
-| e50f   | e50f?      | 5CEFA4?           | 18480  | |
+| e50f   | e25b_v     | 5CEBA2?           | 9430   | |
+| e50f   | e25f_v     | 5CEFA2?           | 9430   | |
+| e50f   | e25f_sc_v  | 5CEFA2?           | 9430   | |
+| e50f   | e50b_v     | 5CEBA4?           | 18480  | |
+| e50f   | e50f       | 5CEFA4?           | 18480  | |
+| e50f   | e50f_sc_v  | 5CEFA4?           | 18480  | |
 | sx50f  | se30b      | ? | |
 | sx50f  | se30b_sc   | ? | |
 | sx50f  | se30bs     | ? | |
@@ -34,12 +36,12 @@
 | sx120f | se120b_sc  | ? | |
 | sx120f | se120bs_sc | ? | |
 | sx120f | se120bm_sc | ? | |
-| sx120f | se90b      | ? | |
-| sx120f | se90bs     | ? | |
-| sx120f | se90m      | ? | |
-| sx120f | se90b_sc   | ? | |
-| sx120f | se90bs_sc  | ? | |
-| sx120f | se90m_sc   | ? | |
+| sx120f | se90b      | 5CSEBA5? | |
+| sx120f | se90bs     | 5CSEBA5? | |
+| sx120f | se90m      | 5CSEBA5? | |
+| sx120f | se90b_sc   | 5CSEBA5? | |
+| sx120f | se90bs_sc  | 5CSEBA5? | |
+| sx120f | se90m_sc   | 5CSEBA5? | |
 | sx120f | st120f     | ? | |
 | sx120f | st120f_sc  | ? | |
 | sx120f | st90f      | ? | |
