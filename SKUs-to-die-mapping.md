@@ -63,6 +63,7 @@ Notes:
 - sx-prefixed dies have hard ARM cores on them
   - bs-suffixed models have one ARM core
   - bm-suffixed models have a hard memory controller
+- _sc suffixed models can correct single-bit CRC errors
 
 ## Arria V
 
