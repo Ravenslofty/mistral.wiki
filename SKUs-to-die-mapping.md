@@ -46,7 +46,10 @@
 | sx120f | sx120f_sc  | ? | |
 | sx120f | sc90f      | ? | |
 | sx120f | sx90f_sc   | ? | |
-| gt150f | | | AKA d6_gt150f |
+| gt150f | gt150f     | ? | die also known as d6_gt150f |
+| gt150f | e150b      | ? | die also known as d6_gt150f |
+| gt150f | e150f      | ? | die also known as d6_gt150f |
+| gt150f | e150f_sc   | ? | die also known as d6_gt150f |
 | gt300f | | | |
 
 ## Arria V
