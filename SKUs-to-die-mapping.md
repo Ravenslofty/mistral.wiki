@@ -47,11 +47,11 @@
 | sx120f | sc90f      | ? | |
 | sx120f | sx90f_sc   | ? | |
 | gt150f | gt150f     | 5CGTFD7? | | die also known as d6_gt150f |
-| gt150f | e150b      | 5CEBA7/5CEBA9? | | die also known as d6_gt150f |
-| gt150f | e150f      | 5CEFA7/5CEFA9? | | die also known as d6_gt150f |
-| gt150f | e150f_sc   | 5CEFA7/5CEFA9? | | die also known as d6_gt150f |
-| gt300f | gt300f     | 5CGTFD9? | |
-| gt300f | gt300f_sc  | 5CGTFD9? | |
+| gt150f | e150b      | 5CEBA7? | | die also known as d6_gt150f |
+| gt150f | e150f      | 5CEFA7? | | die also known as d6_gt150f |
+| gt150f | e150f_sc   | 5CEFA7? | | die also known as d6_gt150f |
+| gt300f | gt300f     | 5CGTFD9? | 113560 | |
+| gt300f | gt300f_sc  | 5CGTFD9? | 113560 | |
 | gt300f | gx300b     | ? | |
 | gt300f | gx300f     | ? | |
 | gt300f | gx300fsc   | ? | |
