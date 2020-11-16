@@ -1,13 +1,14 @@
 ## Cyclone V
 
-|  die   |    model   | SKU (part number) | ALMs | notes |
-|--------|------------|-------------------|------|------|
+|  die   |    model   | SKU (part number) |  ALMs  | notes |
+|--------|------------|-------------------|--------|-------|
 | gx25f  | gx25b      | ? | |
 | gx25f  | gx25f      | ? | |
 | gx25f  | gx25b_sc   | ? | |
-| e50f   | e25b       | 5CEBA2? | |
-| e50f   | e25f       | 5CEFA2? | |
-| e50f   | e50b       | 5CEBA4? | |
+| e50f   | e25b       | 5CEBA2?           | 9430   | |
+| e50f   | e25f       | 5CEFA2?           | 9430   | |
+| e50f   | e50b       | 5CEBA4?           | 18480  | |
+| e50f   | e50f?      | 5CEFA4?           | 18480  | |
 | sx50f  | se30b      | ? | |
 | sx50f  | se30b_sc   | ? | |
 | sx50f  | se30bs     | ? | |
@@ -27,7 +28,7 @@
 | gt75f  | gx50b      | ? | |
 | gt75f  | gx50f      | ? | |
 | gt75f  | gx50fsc    | ? | |
-| sx120f | se120b     | 5CSEBA6 | 41910 | |
+| sx120f | se120b     | 5CSEBA6           | 41910 | |
 | sx120f | se120bs    | ? | |
 | sx120f | se120bm    | ? | |
 | sx120f | se120b_sc  | ? | |
@@ -46,15 +47,15 @@
 | sx120f | sx120f_sc  | ? | |
 | sx120f | sc90f      | ? | |
 | sx120f | sx90f_sc   | ? | |
-| gt150f | gt150f     | 5CGTFD7? | | die also known as d6_gt150f |
-| gt150f | e150b      | 5CEBA7? | | die also known as d6_gt150f |
-| gt150f | e150f      | 5CEFA7? | | die also known as d6_gt150f |
-| gt150f | e150f_sc   | 5CEFA7? | | die also known as d6_gt150f |
-| gt300f | gt300f     | 5CGTFD9? | 113560 | |
-| gt300f | gt300f_sc  | 5CGTFD9? | 113560 | |
-| gt300f | gx300b     | ? | |
-| gt300f | gx300f     | ? | |
-| gt300f | gx300fsc   | ? | |
+| gt150f | gt150f     | 5CGTFD7?          |        | die also known as d6_gt150f |
+| gt150f | e150b      | 5CEBA7?           |        | die also known as d6_gt150f |
+| gt150f | e150f      | 5CEFA7?           |        | die also known as d6_gt150f |
+| gt150f | e150f_sc   | 5CEFA7?           |        | die also known as d6_gt150f |
+| gt300f | gt300f     | 5CGTFD9?          | 113560 | |
+| gt300f | gt300f_sc  | 5CGTFD9?          | 113560 | |
+| gt300f | gx300b     | ?                 | 113560 | |
+| gt300f | gx300f     | ?                 | 113560 | |
+| gt300f | gx300fsc   | ?                 | 113560 | |
 
 ## Arria V
 
